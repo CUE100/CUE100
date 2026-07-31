@@ -5,7 +5,7 @@ Builder,founder [slade](https://slade-thread-collective.onetapfact.workers.dev) 
 building up from the math, backprop, autograd, optimization, neural networks all inside Pytorch from my mac...
 
 **what im into:**
-mechanistic interpretability, whether the structures a network learns are universal or just an artifact of training, multi agent / artificial life as a testbed for watching behavior emerge without hand designing it;
+ coding in Pytorch , AI , ML, whether the structures a network learns are universal or just an artifact of training, multi agent / artificial life as a testbed for watching behavior emerge without hand designing it;
 
 **projects**
 
