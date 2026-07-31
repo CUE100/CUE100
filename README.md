@@ -1,18 +1,15 @@
 # CUE
 
-Independent researcher focused on AI interpretability — understanding the internal mechanisms of neural networks rather than treating them as black boxes.
+independent, working on understanding what's actually happening inside neural nets. not really satisfied treating them as black boxes...
 
-Currently building foundational depth in deep learning from first principles (backpropagation, autograd, optimization) as groundwork for interpretability-focused research.
+building up from the math, backprop, autograd, optimizatio...
+**into:**
+mechanistic interp, whether the structures a network learns are universal or just an artifact of training, multi agent / artificial life as a testbed for watching behavior emerge without hand designing it,,,
 
-### Research Interests
-- Mechanistic interpretability of neural networks
-- Learning and memory structures — whether they generalize across systems or are human-specific
-- Deep learning foundations: backpropagation, autograd, optimization, from mathematical first principles
-- Multi-agent and artificial-life systems as testbeds for studying emergent behavior
+**projects**
 
-**Projects**
+[AI simulation](https://github.com/CUE100/AI-simulation) —(still in progress ...) 2.5D simulation, agents evolve on thier own. testing if learning and memory generalize past biology.
 
-- **[AI-simulation](https://github.com/CUE100/AI-simulation)** — A 2.5D artificial-life environment where agents evolve and adapt, investigating whether learning and memory follow structures that generalize beyond biological cognition.
-- **[pytorch](https://github.com/CUE100/pytorch)** — Implementations covering core deep learning mechanics: backpropagation, autograd, and neural network fundamentals, built to understand *why* these methods work, not just how to call them.
+[pytorch](https://github.com/CUE100/pytorch) — core deep learning mechanics from scratch. backprop, autograd, nn fundamentals. built to understand it, not just use it.
 
-**Contact:** onetapfact@gmail.com
+onetapfact@gmail.com
