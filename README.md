@@ -6,7 +6,7 @@ Builder and founder of **[slade](https://slade-thread-collective.onetapfact.work
 
 | Repository | Description | Stack |
 | :--- | :--- | :--- |
-| **[Terminal_agent](https://github.com/CUE100/Terminal_agent)** | Local, safety-first macOS `@` terminal assistant powered by RL fine-tuned Qwen 3.5 4B & 9B models (**0.92 / 0.83** vs **0.81** on the 900-task v5 benchmark). | Python · Ollama · GGUF · RL |
+| **[Terminal_agent](https://github.com/CUE100/Terminal_agent)** | Local, safety-first macOS `@` terminal assistant powered by RL fine-tuned Qwen 3.5 4B & 9B models (**0.92 / 0.83** vs **0.81** on the 900-task v2 benchmark). | Python · Ollama · GGUF · RL |
 | **[sim_eval](https://github.com/CUE100/sim_eval)** | Deterministic 2.5D natural-world simulation & live web dashboard for empirical multi-agent LLM evaluation and unattended 72h runs. | Python · Docker · Gemini |
 | **[AI-simulation](https://github.com/CUE100/AI-simulation)** | Early procedural 2.5D world engine and PyTorch multimodal agent-brain skeleton for artificial-life experiments. | C++17 · SFML 3 · PyTorch |
 
