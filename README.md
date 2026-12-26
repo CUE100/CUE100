@@ -1,6 +1,6 @@
 # Hi, I'm Rakshit (CUE100)
 
-Builder and founder of **[slade](https://slade-thread-collective.onetapfact.workers.dev)**. I build local RL tooling, multi-agent simulation environments, and deep learning code from scratch on macOS — focused on understanding what's happening underneath instead of treating models as black boxes.
+Builder and founder of **[slade](https://getslade.me)**. I build local RL tooling, multi-agent simulation environments, and deep learning code from scratch on macOS — focused on understanding what's happening underneath instead of treating models as black boxes.
 
 ## Featured Projects
 
