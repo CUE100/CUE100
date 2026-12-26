@@ -1,16 +1,31 @@
-# CUE
+# Hi, I'm Rakshit (CUE100)
 
-Builder,founder [slade](https://slade-thread-collective.onetapfact.workers.dev) as well as developer, working on understanding what's actually happening inside neural nets while learning Pytorch and AI.( not really satisfied treating them as black boxes...)
+Builder and founder of **[slade](https://slade-thread-collective.onetapfact.workers.dev)**. I build local RL tooling, multi-agent simulation environments, and deep learning code from scratch on macOS — focused on understanding what's happening underneath instead of treating models as black boxes.
 
-building up from the math, backprop, autograd, optimization, neural networks all inside Pytorch from my mac...
+## Featured Projects
 
-**what im into:**
- coding in Pytorch , AI , ML, whether the structures a network learns are universal or just an artifact of training, multi agent / artificial life as a testbed for watching behavior emerge without hand designing it;
+| Repository | Description | Stack |
+| :--- | :--- | :--- |
+| **[Terminal_agent](https://github.com/CUE100/Terminal_agent)** | Local, safety-first macOS `@` terminal assistant powered by RL fine-tuned Qwen 3.5 4B & 9B models (**0.92 / 0.83** vs **0.81** on the 900-task v5 benchmark). | Python · Ollama · GGUF · RL |
+| **[sim_eval](https://github.com/CUE100/sim_eval)** | Deterministic 2.5D natural-world simulation & live web dashboard for empirical multi-agent LLM evaluation and unattended 72h runs. | Python · Docker · Gemini |
+| **[AI-simulation](https://github.com/CUE100/AI-simulation)** | Early procedural 2.5D world engine and PyTorch multimodal agent-brain skeleton for artificial-life experiments. | C++17 · SFML 3 · PyTorch |
 
-**projects**
+## Learning & Practice
 
-[AI simulation](https://github.com/CUE100/AI-simulation) —(still in progress ...) 2.5D simulation, agents evolve on thier own. testing if learning and memory generalize past biology.
+| Repository | Description |
+| :--- | :--- |
+| **[Gymnasium](https://github.com/CUE100/Gymnasium)** | RL playground: CartPole basics, Blackjack Q-learning, and custom 1D/2D/obstacle environments. |
+| **[pytorch](https://github.com/CUE100/pytorch)** | PyTorch fundamentals from scratch — tensors, autograd, DataLoaders, CNNs, and FashionMNIST loops. |
+| **[ZCO_PREP](https://github.com/CUE100/ZCO_PREP)** | Zonal Computing Olympiad (ZCO) prep in Python — graphs, BFS, DP, greedy, prefix sums, and heaps. |
+| **[Python_Topics](https://github.com/CUE100/Python_Topics)** | Archive of foundational Python exercises, OOP scripts, and mini-projects. |
 
-[pytorch](https://github.com/CUE100/pytorch) — core deep learning mechanics from scratch. backprop, autograd, nn fundamentals. built to understand it, not just use it.
+## Currently Exploring
 
-contact me 👀----- onetapfact@gmail.com 
+- **Local RL agents & safety-first tooling** — compact quantized models that inspect before acting and gate destructive commands.
+- **Multi-agent evaluation & interpretability** — long-horizon behavioral benchmarks with persistent memory and ablations.
+- **Deep learning internals** — whether learned representations follow general structures or training-specific artifacts.
+
+## Contact
+
+- Email: `onetapfact@gmail.com`
+- X: [@CueEditz](https://x.com/CueEditz)
